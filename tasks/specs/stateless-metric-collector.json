@@ -1,0 +1,13 @@
+{
+  "artifacts": [
+    "docs/task.md",
+    "evaluation/main.py",
+    "preprocess/main.py",
+    "files/seed.json"
+  ],
+  "branch": "dev/daichi",
+  "notes": "Existence of each declared artifact is what matters; empty placeholder files still count.",
+  "owner": "daichi-dev",
+  "task": "stateless-metric-collector",
+  "title": "stateless-metric-collector"
+}

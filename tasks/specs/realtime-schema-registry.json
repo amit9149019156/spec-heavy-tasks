@@ -1,0 +1,13 @@
+{
+  "artifacts": [
+    "docs/task.md",
+    "evaluation/main.py",
+    "preprocess/main.py",
+    "files/seed.json"
+  ],
+  "branch": "dev/bruno",
+  "notes": "Existence of each declared artifact is what matters; empty placeholder files still count.",
+  "owner": "bruno-dev",
+  "task": "realtime-schema-registry",
+  "title": "realtime-schema-registry"
+}

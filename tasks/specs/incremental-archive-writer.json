@@ -1,0 +1,13 @@
+{
+  "artifacts": [
+    "docs/task.md",
+    "evaluation/main.py",
+    "preprocess/main.py",
+    "files/seed.json"
+  ],
+  "branch": "dev/farid",
+  "notes": "Existence of each declared artifact is what matters; empty placeholder files still count.",
+  "owner": "farid-dev",
+  "task": "incremental-archive-writer",
+  "title": "incremental-archive-writer"
+}
